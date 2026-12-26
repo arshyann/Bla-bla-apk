@@ -1,0 +1,31 @@
+*{box-sizing:border-box;margin:0;touch-action:none;user-select:none}
+body{overflow:hidden;background:#3a3f44;color:#f2ead8;font:16px system-ui,sans-serif}
+canvas{display:block}
+[hidden]{display:none!important}
+#menu{position:fixed;inset:0;margin:auto;width:min(92vw,360px);height:max-content;max-height:100vh;overflow:auto;display:grid;gap:10px;padding:20px;background:#1f2428ee;border-top:6px solid #f2b01e}
+h1{font:800 34px Impact,sans-serif;letter-spacing:1px}
+button,select,input{font:inherit;padding:10px;border:0;border-radius:3px;min-width:0}
+input{user-select:text;flex:1}
+button{background:#f2b01e;color:#1f2428;font-weight:700}
+.row{display:flex;gap:8px}
+#top,#info{position:fixed;left:12px;top:10px;text-shadow:0 1px 3px #000}
+#info{top:56px}
+#bar{position:fixed;left:12px;top:36px;width:220px;height:12px;background:#000a}
+#bar i{display:block;height:100%;background:#7ed957}
+#joy,#pad{position:fixed;bottom:20px;display:none}
+#joy{left:20px;width:130px;height:130px;border-radius:50%;background:#0005;border:2px solid #fff8}
+#joy b{position:absolute;left:38px;top:38px;width:50px;height:50px;border-radius:50%;background:#f2b01e}
+#pad{right:14px;grid-template-columns:72px 72px;gap:10px}
+#pad button{height:64px;opacity:.85}
+@media(pointer:coarse){#joy{display:block}#pad{display:grid}}
+#menu{border-radius:16px;border:1px solid #fff2;border-top:4px solid #f2b01e;background:linear-gradient(160deg,#2a3138f2,#14181cf2);box-shadow:0 20px 60px #000a}
+button,select,input{border-radius:10px}
+button{background:linear-gradient(#ffd15c,#e89a0c);box-shadow:0 4px 0 #8a5a05,0 8px 16px #0006;transition:transform .08s,box-shadow .08s}
+button:active{transform:translateY(4px);box-shadow:0 0 0 #8a5a05}
+button:disabled{opacity:.5}
+#pad button{border-radius:50%;height:72px;border:2px solid #fff8}
+#bar{border-radius:8px;overflow:hidden}
+#bar i{transition:width .2s;background:linear-gradient(90deg,#e74c3c,#7ed957)}
+#turn{display:none;position:fixed;top:42%;width:100%;text-align:center;font-size:22px;text-shadow:0 2px 6px #000}
+@media(orientation:portrait) and (pointer:coarse){#turn{display:block}}
+@media(max-height:500px){#menu{padding:10px 16px;gap:6px}h1{font-size:24px}button,input,select{padding:7px}}
